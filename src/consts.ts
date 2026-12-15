@@ -97,11 +97,11 @@ export const CONTACT = {
  * inbox configured in the Web3Forms dashboard, so staff emails never appear in page
  * source. Set PUBLIC_WEB3FORMS_KEY in the environment (Cloudflare Pages → Settings →
  * Environment variables). Configure topic→inbox routing in the Web3Forms dashboard:
- *   General → a monitored inbox (e.g. Partnerships/Bethany or Ops/Susanna)
- *   Twin Oaks housing → Resident Services group (Audrey)
- *   LifeChange → Family Support group (LCP staff)
+ *   General → a monitored inbox (e.g. Partnerships Coordinator or Operations Manager)
+ *   Twin Oaks housing → Resident Services group (Resident Services Coordinator)
+ *   LifeChange → Family Support group (LCP Director / Resident Services Coordinator)
  *   Volunteer → Family Support / volunteer coordinator
- *   Partnership → Partnerships group (Bethany)
+ *   Partnership → Partnerships group (Partnerships Coordinator)
  */
 export const WEB3FORMS_KEY =
   import.meta.env.PUBLIC_WEB3FORMS_KEY ?? 'YOUR-WEB3FORMS-ACCESS-KEY';
