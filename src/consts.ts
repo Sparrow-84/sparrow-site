@@ -99,7 +99,7 @@ export const CONTACT = {
  * Environment variables). Configure topic→inbox routing in the Web3Forms dashboard:
  *   General → a monitored inbox (e.g. Partnerships/Bethany or Ops/Susanna)
  *   Twin Oaks housing → Resident Services group (Audrey)
- *   LifeChange → Family Support group (Shelly/Audrey)
+ *   LifeChange → Family Support group (LCP staff)
  *   Volunteer → Family Support / volunteer coordinator
  *   Partnership → Partnerships group (Bethany)
  */
