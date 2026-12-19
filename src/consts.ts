@@ -7,7 +7,7 @@
  */
 
 export const SITE = {
-  name: 'Sparrow Inc.',
+  name: 'Sparrow',
   shortName: 'Sparrow',
   url: 'https://sparrowinc.org',
   tagline: 'Where hope is found.',
@@ -18,7 +18,7 @@ export const SITE = {
 };
 
 export const ORG = {
-  legalName: 'Sparrow Inc.',
+  legalName: 'Sparrow',
   ein: '30-1210825',
   incorporated: 2019,
   address: {
