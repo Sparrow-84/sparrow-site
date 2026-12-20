@@ -6,12 +6,15 @@ import PhotoGallery from '../components/PhotoGallery.astro';
 import FAQAccordion from '../components/FAQAccordion.astro';
 import { photo } from '../lib/media';
 import CommunityCenterBanner from '../components/CommunityCenterBanner.astro';
+import { SHOW_HOPE_FUND } from '../consts';
 
 const program = await getEntry('community', 'twin-oaks');
 if (!program) throw new Error('Missing community entry: twin-oaks');
 const { Content } = await program.render();
 const d = program.data;
-const faqs = (await getCollection('faqs')).filter((f) => f.data.program === 'twin-oaks');
+const faqs = (await getCollection('faqs')).filter(
+  (f) => f.data.program === 'twin-oaks' && (SHOW_HOPE_FUND || !f.id.startsWith('twin-oaks-hope-fund')),
+);
 ---
 
 <ProgramLayout
@@ -21,7 +24,7 @@ const faqs = (await getCollection('faqs')).filter((f) => f.data.program === 'twi
   tagline={d.tagline}
   heroImage={photo(d.heroImage)}
   eyebrow="A Sparrow Housing Community"
-  donateFunds={['communityCenter']}
+  donateFunds={SHOW_HOPE_FUND ? ['communityCenter', 'hopeFund'] : ['communityCenter']}
 >
   <Section bg="white">
     <div class="grid gap-10 md:grid-cols-2">

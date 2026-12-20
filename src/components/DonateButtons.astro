@@ -1,5 +1,5 @@
 ---
-import { GIVEBUTTER } from '../consts';
+import { GIVEBUTTER, SHOW_HOPE_FUND } from '../consts';
 
 type Fund = 'general' | 'communityCenter' | 'hopeFund';
 
@@ -11,7 +11,7 @@ interface Props {
   /** General Fund gets the unique/primary color, the rest share gold. Set false to keep everything uniform gold. */
   highlightGeneral?: boolean;
 }
-const { class: className = '', onDark = false, funds = ['general', 'communityCenter'], highlightGeneral = true } = Astro.props;
+const { class: className = '', onDark = false, funds = SHOW_HOPE_FUND ? ['general', 'communityCenter', 'hopeFund'] : ['general', 'communityCenter'], highlightGeneral = true } = Astro.props;
 
 const FUND_INFO: Record<Fund, { href: string; label: string }> = {
   general: { href: GIVEBUTTER.generalFund, label: 'Give to the General Fund' },

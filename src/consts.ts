@@ -37,6 +37,17 @@ export const GIVEBUTTER = {
 };
 
 /**
+ * Hope Fund (Homes of Hope) on the website. The fund still exists; we're just not
+ * advertising it right now (decided Dec 2026). Set to true to bring back, all at once:
+ * the Give page card, the "Give to the Hope Fund" donate button (incl. Twin Oaks page)
+ * and the "What is the Hope Fund?" FAQ. Also add this sentence back to the end of the
+ * first paragraph in src/content/community/twin-oaks.md:
+ * "— and the Hope Fund stands ready when a neighbor faces an unexpected crisis."
+ * (replacing the final period after "thriving").
+ */
+export const SHOW_HOPE_FUND = false;
+
+/**
  * Community Center fundraising bar (/community-center).
  * GiveButter gifts are added live by functions/api/community-center-total.js.
  * `raisedOutsideGivebutter` = gifts that did NOT come through GiveButter (grants, checks,
